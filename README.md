@@ -2,10 +2,10 @@
 
 <div align="center">
 
-![Java](https://img.shields.io/badge/Java-Swing-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+![Java](https://img.shields.io/badge/Java-Swing-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Weather](https://img.shields.io/badge/Weather-Open--Meteo-00A67E?style=for-the-badge&logo=openstreetmap&logoColor=white)
-![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-4C566A?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-4C566A?style=for-the-badge&logo=linux&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge&logo=checkmarx&logoColor=white)
 
 **A clean desktop dashboard with a live digital clock, precision stopwatch, lap tracking, and live Pakistani city weather.**
 
@@ -83,7 +83,7 @@
 
 ### Option 1: Run the packaged JAR
 
-From the project folder:
+Download `ClockStopwatchWeather.jar` from the [**Releases**](https://github.com/RehanDilawar/ClockStopwatchWeather/releases/) tab of this repository, then run:
 
 ```bash
 java -jar ClockStopwatchWeather.jar
@@ -94,7 +94,7 @@ You can also double-click `ClockStopwatchWeather.jar` if Java is associated with
 ### Option 2: Run from source
 
 ```bash
-javac -d bin src\*.java
+javac -d bin src/*.java
 java -cp bin ClockStopwatchWeather
 ```
 
@@ -102,7 +102,7 @@ java -cp bin ClockStopwatchWeather
 
 1. Open the project in Visual Studio Code.
 2. Install the **Extension Pack for Java**.
-3. Open `src\ClockStopwatchWeather.java`.
+3. Open `src/ClockStopwatchWeather.java`.
 4. Select **Run Java** above the `main` method.
 
 ---
@@ -117,11 +117,11 @@ ClockStopwatchWeather/
 │   ├── StopwatchPanel.java         # Stopwatch and lap controls
 │   ├── WeatherPanel.java           # City selector and weather UI
 │   └── WeatherService.java         # Open-Meteo API integration
-├── bin/                            # Compiled Java classes
 ├── images/                         # Application screenshots
-├── ClockStopwatchWeather.jar       # Executable JAR
 └── README.md
 ```
+
+*(Compiled `bin/` classes and the executable `ClockStopwatchWeather.jar` are excluded via `.gitignore`; grab the pre-built `.jar` from [**Releases**.](https://github.com/RehanDilawar/ClockStopwatchWeather/releases/))*
 
 ---
 
@@ -151,6 +151,13 @@ The app requests the current temperature and weather code for the selected city.
 - `java.net.HttpURLConnection`
 - Open-Meteo API
 - Visual Studio Code
+
+---
+
+## 👥 Authors
+
+- **Rehan Dilawar** — [@RehanDilawar](https://github.com/RehanDilawar)
+- **Abdullah Fayaz** — [@itsabdullahfayaz](https://github.com/itsabdullahfayaz)
 
 ---
 
